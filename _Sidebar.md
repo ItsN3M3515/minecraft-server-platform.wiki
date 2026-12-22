@@ -1,0 +1,7 @@
+- [Start](/ItsN3M3515/minecraft-server-platform/wiki/Home)
+- [Your own server](/ItsN3M3515/minecraft-server-platform/wiki/Your-own-server)
+- [Walkthrough](/ItsN3M3515/minecraft-server-platform/wiki/Walkthrough)
+- [Architecture](/ItsN3M3515/minecraft-server-platform/wiki/Architecture)
+- [Stop decisions](/ItsN3M3515/minecraft-server-platform/wiki/Stop-decisions)
+- [Operations](/ItsN3M3515/minecraft-server-platform/wiki/Operations)
+- [Release process](/ItsN3M3515/minecraft-server-platform/wiki/Release-process)
